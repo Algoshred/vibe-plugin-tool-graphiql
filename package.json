@@ -35,7 +35,7 @@
     "url": "https://github.com/tvvignesh"
   },
   "license": "MIT",
-  "description": "GraphQL Playground (GraphiQL) — embedded in VibeControls agent",
+  "description": "GraphQL Playground (GraphiQL) \u2014 embedded in VibeControls agent",
   "devDependencies": {
     "@burdenoff/toolchain": "2026.1107.14",
     "@types/bun": "^1.4.4",
@@ -71,7 +71,8 @@
     "!dist/**/*.map",
     "src/ui/**/*",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "vibe-plugin.sig.json"
   ],
   "overrides": {
     "lodash": ">=4.17.21",
